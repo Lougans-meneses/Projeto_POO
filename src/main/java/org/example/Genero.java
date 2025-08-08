@@ -8,5 +8,6 @@ public enum Genero {
     FICCAO,
     ROMANCE,
     DOCUMENTARIO,
-    ANIMACAO;
+    ANIMACAO,
+    SUSPENSE;
 }

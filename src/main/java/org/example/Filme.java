@@ -59,6 +59,23 @@ public class Filme {
         return nome;
     }
 
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public void setDataLancamento(String dataLancamento) {
+        this.dataLancamento = dataLancamento;
+    }
+
+    public void setOrcamento(double orcamento) {
+        this.orcamento = orcamento;
+    }
+
+    public void setDescricao(String descricao) {
+        this.descricao = descricao;
+    }
+
+
     public void exibirDetalhes() {
         System.out.println("\nFilme: " + nome);
         System.out.println("Lançamento: " + dataLancamento);
