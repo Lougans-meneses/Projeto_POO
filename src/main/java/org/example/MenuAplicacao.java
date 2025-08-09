@@ -49,7 +49,6 @@ public class MenuAplicacao {
     }
 
     private void carregarDadosIniciais() {
-        // Filme 1
         Filme filme1 = new Filme("O Código Java", "2024-11-15", 5000000, "Um suspense sobre programação orientada a objetos.");
         Diretor diretor1 = new Diretor("João Silva", "Masculino", "Brasileiro", 45);
         Ator ator1_1 = new Ator("Maria Souza", "Feminino", "Brasileira", 30);
@@ -61,7 +60,6 @@ public class MenuAplicacao {
         filme1.adicionarAvaliacao(8.5);
         catalogo.adicionarFilme(filme1);
 
-        // Filme 2
         Filme filme2 = new Filme("A Volta dos Bits", "2023-06-10", 3500000, "Ação frenética no mundo da computação.");
         Diretor diretor2 = new Diretor("Ana Ribeiro", "Feminino", "Portuguesa", 40);
         Ator ator2_1 = new Ator("Pedro Costa", "Masculino", "Português", 33);
@@ -71,7 +69,6 @@ public class MenuAplicacao {
         filme2.adicionarAvaliacao(7.9);
         catalogo.adicionarFilme(filme2);
 
-        // Filme 3
         Filme filme3 = new Filme("Códigos do Coração", "2022-02-14", 2000000, "Um romance entre dois programadores.");
         Diretor diretor3 = new Diretor("Laura Mendes", "Feminino", "Brasileira", 38);
         Ator ator3_1 = new Ator("Juliana Paiva", "Feminino", "Brasileira", 28);
@@ -81,7 +78,6 @@ public class MenuAplicacao {
         filme3.adicionarAvaliacao(8.1);
         catalogo.adicionarFilme(filme3);
 
-        // Filme 4
         Filme filme4 = new Filme("Erro 404", "2025-01-25", 4200000, "Drama sobre um bug que mudou vidas.");
         Diretor diretor4 = new Diretor("Miguel Torres", "Masculino", "Espanhol", 50);
         Ator ator4_1 = new Ator("Luiz Henrique", "Masculino", "Brasileiro", 36);
@@ -91,7 +87,6 @@ public class MenuAplicacao {
         filme4.adicionarAvaliacao(7.4);
         catalogo.adicionarFilme(filme4);
 
-        // Filme 5
         Filme filme5 = new Filme("Byte Assassino", "2023-10-31", 6000000, "Terror no mundo dos algoritmos.");
         Diretor diretor5 = new Diretor("Clara Martins", "Feminino", "Brasileira", 42);
         Ator ator5_1 = new Ator("Fernando Rocha", "Masculino", "Brasileiro", 39);

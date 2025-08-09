@@ -24,24 +24,6 @@ public class Filme {
         this.avaliacoes = new ArrayList<>();
     }
 
-    public void setDiretor(Diretor diretor) {
-        this.diretor = diretor;
-    }
-
-    public void adicionarAtor(Ator ator) {
-        elenco.add(ator);
-    }
-
-    public void adicionarGenero(Genero genero) {
-        generos.add(genero);
-    }
-
-    public void adicionarAvaliacao(double nota) {
-        if (nota >= 0 && nota <= 10) {
-            avaliacoes.add(nota);
-        }
-    }
-
     public double getMediaAvaliacoes() {
         if (avaliacoes.isEmpty()) return 0;
         double soma = 0;
@@ -52,7 +34,7 @@ public class Filme {
     }
 
     public String getAnoLancamento() {
-        return dataLancamento.split("-")[0]; // se formato for "YYYY-MM-DD"
+        return dataLancamento.split("-")[0];
     }
 
     public String getNome() {
@@ -75,6 +57,23 @@ public class Filme {
         this.descricao = descricao;
     }
 
+    public void setDiretor(Diretor diretor) {
+        this.diretor = diretor;
+    }
+
+    public void adicionarAtor(Ator ator) {
+        elenco.add(ator);
+    }
+
+    public void adicionarGenero(Genero genero) {
+        generos.add(genero);
+    }
+
+    public void adicionarAvaliacao(double nota) {
+        if (nota >= 0 && nota <= 10) {
+            avaliacoes.add(nota);
+        }
+    }
 
     public void exibirDetalhes() {
         System.out.println("\nFilme: " + nome);
@@ -89,7 +88,7 @@ public class Filme {
         if (!elenco.isEmpty()) {
             System.out.println("Elenco:");
             for (Ator ator : elenco) {
-                ator.exibirInformacoes(); // <- E AQUI TAMBÉM
+                ator.exibirInformacoes();
             }
         }
     }
